@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 10px 0px;
+            box-sizing: border-box;
+        }
+        .imagebox {
+            width: 200px;
+            height: 200px;
+            border: 2px solid #333;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        .image-box::before,
+        .image-box::after {
+            content: '';
+            position: absolute;
+            width: 180px;
+            height: 2px;
+            background-color: #333;
+        }
+        .image-box::before {
+            transform: rotate(45deg);
+        }
+        .image-box::after {
+            transform: rotate(-45deg);
+        }
+    </style>
+</head>
+<body>
+    <fieldset style="border: 3px solid black;">
+        <legend>From Upload Foto Masjid</legend>
+        <div class="">
+            <label">Nama Mesjid :</label>
+            <select>
+                <option value="Masjid NF">Masjid NF</option>
+                <option value="Masjid Jami Mardhotillah">Masjid Jami Mardhotillah</option>
+            </select>
+        </div>
+        <div>
+            <label>Judul Foto  :</label>
+            <input type="text" id="title">
+        </div>
+        <div>
+            <button type="button">Upload Foto</button>
+        </div>
+        <hr style="border: none; border-top: 3px solid black;">
+        <br>
+        <br>
+        <div class="image-upload">
+            <div class="image-box"></div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <hr style="border: none; border-top: 3px solid black;">
+        <br>
+        <br>
+        <div class="image-upload">
+            <div class="image-box"></div>
+        </div>
+        <br>
+        <br>
+        <br>
+    </fieldset>
+</body>
+</html>
